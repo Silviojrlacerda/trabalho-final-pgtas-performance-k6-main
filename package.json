@@ -1,0 +1,29 @@
+{
+  "name": "trabalho-final-api",
+  "version": "1.0.0",
+  "description": "Esta é uma API REST para gerenciamento de usuários e contatos, desenvolvida em Node.js com Express. Os dados são armazenados em memória (variáveis), ideal para estudos de testes e automação de APIs.",
+  "main": "app.js",
+  "scripts": {
+    "test": "mocha test/**/*.test.js --timeout10000",
+    "start": "node server.js",
+    "k6:run": "k6 run --out json=test/k6/results.json --out csv=test/k6/results.csv test/k6/performance.js",
+    "k6:report": "node test/k6/generateReport.js",
+    "k6:test": "npm run k6:run && npm run k6:report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "chai": "^4.5.0",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mocha": "^11.7.1",
+    "sinon": "^21.0.0",
+    "supertest": "^7.1.4",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.1.0"
+  }
+}
